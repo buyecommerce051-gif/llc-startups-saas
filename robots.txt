@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buyecommerce051-gif.github.io/llc-startups-saas/sitemap.xml
